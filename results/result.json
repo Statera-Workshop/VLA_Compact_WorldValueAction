@@ -1,0 +1,17 @@
+{
+ "name": "rob4_wav",
+ "group": "P4_ROBOT",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, better than the mean action",
+ "metric": "val action error, 16 steps, normalised (lower is better)",
+ "value": 0.5021,
+ "chance": 0.8008,
+ "first10_loss": 0.95131,
+ "last10_loss": 0.2846,
+ "gpu_h": 0.165,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-31 14:41",
+ "notes": "World-Value-Action (Li et al. 2026): video model, trajectory value and action decoder; at test time the noise distribution is moved to high-value futures in 3 rounds. Workshop: value = progress of the episode, reversed futures as negatives; open loop, normalised actions; with the images of other frames 0.9974 (information); 20.7 M parameters, 20000 steps, batch 32, 41391 train windows, 320 val windows; peak VRAM 5.3 GiB; seed 777"
+}
